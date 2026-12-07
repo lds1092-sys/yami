@@ -1,13 +1,13 @@
 {
   "schema": "YAMI_DB_UPDATE_V1",
-  "latest_version": "V1.0.30",
+  "latest_version": "V1.0.31",
   "required": false,
   "force_download": false,
   "file_name": "fare_v2.db",
   "download_url": "https://raw.githubusercontent.com/lds1092-sys/yami/main/fare_v2.db",
-  "sha256": "B4C95888FC107FAFE334197EF4DF23AC96C02736F6191A79692397E5DAEE7098",
+  "sha256": "AD367CAB3F1920DD15D3E12152C945D5178C728322A7F08AF289C995168725CF",
   "size_bytes": 3567616,
   "message": "업체요금 DB 업데이트",
-  "generated_at": "2026-12-07 11:14:52",
+  "generated_at": "2026-12-07 11:17:58",
   "generated_by": "야미 라이선스 관리자 V4.0.0"
 }
