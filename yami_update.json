@@ -1,11 +1,11 @@
 {
   "latest_version": "V7.9.12",
   "min_required_version": "V6.3.3",
-  "required": false,
+  "required": true,
   "file_name": "야미퀵매니저PRO.exe",
   "download_url": "https://github.com/lds1092-sys/yami/releases/download/V7.9.12/YAMI_QuickManager_PRO.exe",
   "sha256": "7550B48084ADE51CA1FECDDF90590959F95672B483DDA41DC0EAD7E8E26B7F05",
-  "message": "V7.9.12 업데이트 테스트 버전이 출시되었습니다. 업데이트를 권장합니다.",
-  "generated_at": "2026-12-18 21:36:49",
+  "message": "V7.1.4 업데이트 테스트 버전이 출시되었습니다. 업데이트를 권장합니다.",
+  "generated_at": "2026-12-18 21:35:27",
   "generated_by": "야미 라이선스 관리자 V4.0.0"
 }
